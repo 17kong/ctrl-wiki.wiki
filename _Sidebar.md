@@ -9,6 +9,12 @@
 * [API(v1 Restful)](http://github.com/17kong/ctrl-wiki/wiki/APIv1_送样服务)
     * [送样服务](http://github.com/17kong/ctrl-wiki/wiki/APIv1_送样服务)
 
+### [Equipment](https://github.com/17kong/ctrl-wiki/wiki/仪器)
+
+* [API(v1 Restful)](http://github.com/17kong/ctrl-wiki/wiki/APIv1_仪器服务)
+    * [仪器服务](http://github.com/17kong/ctrl-wiki/wiki/APIv1_仪器服务)
+    * [培训服务](http://github.com/17kong/ctrl-wiki/wiki/APIv1_培训服务)
+
 ## 附录
 
 * [改动日志](https://github.com/17kong/ctrl-wiki/blob/master/CHANGELOG.md)
