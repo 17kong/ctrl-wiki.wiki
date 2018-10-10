@@ -4,10 +4,20 @@
 
 ## API
 
-### [Sample](https://github.com/17kong/ctrl-wiki/wiki/送样)
+### [Sample](https://github.com/17kong/ctrl-wiki/wiki/APIv1_送样服务)
 
 * [API(v1 Restful)](http://github.com/17kong/ctrl-wiki/wiki/APIv1_送样服务)
     * [送样服务](http://github.com/17kong/ctrl-wiki/wiki/APIv1_送样服务)
+
+### [Reserv](https://github.com/17kong/ctrl-wiki/wiki/APIv1_预约服务)
+
+* [API(v1 Restful)](http://github.com/17kong/ctrl-wiki/wiki/APIv1_预约服务)
+    * [预约服务](http://github.com/17kong/ctrl-wiki/wiki/APIv1_预约服务)
+
+### [Charge](https://github.com/17kong/ctrl-wiki/wiki/APIv1_收费信息)
+
+* [API(v1 Restful)](http://github.com/17kong/ctrl-wiki/wiki/APIv1_收费信息)
+    * [收费信息](http://github.com/17kong/ctrl-wiki/wiki/APIv1_收费信息)
 
 ### [Equipment](https://github.com/17kong/ctrl-wiki/wiki/仪器)
 
