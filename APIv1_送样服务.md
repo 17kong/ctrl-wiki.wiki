@@ -263,11 +263,7 @@ DELETE /sample {"id": 1} // 利用yiqikong_id 定位
 ``` javascript
 Status: 200 OK
 -
-{
-  "id": 1, // 送样ID
-  "source_name": 'swu', // 来源
-  "source_id": 1, // ID
-}
+true
 ```
 
 ``` javascript
