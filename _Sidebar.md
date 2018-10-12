@@ -19,6 +19,9 @@
 * [API(v1 Restful)](http://github.com/17kong/ctrl-wiki/wiki/APIv1_收费信息)
     * [收费信息](http://github.com/17kong/ctrl-wiki/wiki/APIv1_收费信息)
 
+* [API(v1 Restful)](http://github.com/17kong/ctrl-wiki/wiki/APIv1_使用记录)
+    * [使用记录](http://github.com/17kong/ctrl-wiki/wiki/APIv1_使用记录)
+
 ### [Equipment](https://github.com/17kong/ctrl-wiki/wiki/仪器)
 
 * [API(v1 Restful)](http://github.com/17kong/ctrl-wiki/wiki/APIv1_仪器服务)
