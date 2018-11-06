@@ -27,6 +27,8 @@ Status: 200 OK
   "name": "电子显微镜", // 仪器名称
   "can_reserv": 1, // 接受预约
   "can_sample": 0, // 接受送样
+  "sample_lock": 1, // 是否锁定仪器负责人对该仪器的送样设置
+  "reserv_lock": 1, // 是否锁定仪器负责人对该仪器的预约设置
   "need_approval": 1, // 是否审核方可使用
   "need_training": 0, // 是否培训方可使用
 }
@@ -54,6 +56,8 @@ PATCH /equipment/:uuid
   "can_sample": 0, // 接受送样
   "need_approval": 1, // 是否审核方可使用
   "need_training": 0, // 是否培训方可使用
+  "sample_lock": 1, // 是否锁定仪器负责人对该仪器的送样设置
+  "reserv_lock": 1, // 是否锁定仪器负责人对该仪器的预约设置
 }
 ```
 
@@ -71,6 +75,8 @@ Status: 200 OK
   "name": "电子显微镜", // 仪器名称
   "can_reserv": 1, // 接受预约
   "can_sample": 0, // 接受送样
+  "sample_lock": 1, // 是否锁定仪器负责人对该仪器的送样设置
+  "reserv_lock": 1, // 是否锁定仪器负责人对该仪器的预约设置
   "need_approval": 1, // 是否审核方可使用
   "need_training": 0, // 是否培训方可使用
 }
