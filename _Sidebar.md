@@ -1,6 +1,6 @@
 ## [开始](https://github.com/17kong/ctrl-wiki/wiki/Home)
 
-* [部署](https://github.com/17kong/ctrl-wiki/wiki/部署)
+* [部署](https://github.com/17kong/ctrl-wiki/wiki/Deploy)
 
 ## API
 
