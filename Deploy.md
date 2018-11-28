@@ -1,8 +1,8 @@
-#App 部署
+# App 部署
 
-###0. 将 Lims2 升级到 2.18及以上
+### 0. 将 Lims2 升级到 2.18及以上
 
-###1. 创建 Swoole Docker
+### 1. 创建 Swoole Docker
 
 >创建完 Docker 之后，需要进入其并更新 Gini 框架
 
