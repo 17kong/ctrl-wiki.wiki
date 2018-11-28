@@ -30,7 +30,7 @@ docker run \
     huangstomach/gini-swoole:0.9.1
 ```
 
-###2. 重新建立 Beanstalkd 的 Docker
+### 2. 重新建立 Beanstalkd 的 Docker
 
 >重新建立 Beanstalkd 的 Docker 的目的是将其对公网开放，以便让 17Kong 能访问到
 
@@ -50,11 +50,11 @@ docker run \
     docker.genee.in/genee/beanstalkd:v1.10.0-d2017112401
 ```
 
-###3. 打开 Lims2 相关模块
+### 3. 打开 Lims2 相关模块
 
 >打开 Lims2 的 app 和 yiqikong_approval 模块(修改站点下的 lab.php 文件)，并执行create\_orm\_table
 
-###4. 更新 reserv-server
+### 4. 更新 reserv-server
 
 >使用大于 0.5.0 版本的 Docker Image 创建新的 reserv-server 容器(注意新版本配置文件的区别)
 
@@ -72,7 +72,7 @@ docker run \
     docker.genee.in/genee/reserv-server:v0.5.0-d2018011101
 ```
 
-###5. 安装 App 相关的 Gini 应用
+### 5. 安装 App 相关的 Gini 应用
 
 * 需要安装如下应用 (先建立同名数据库)
   * ctrl-charge
@@ -89,7 +89,7 @@ gini cache
 gini orm update
 ```
 
-###6. 修改 ctrl-sample 配置
+### 6. 修改 ctrl-sample 配置
 
 >修改 ctrl-sample 的 raw/config/app.yml 配置。如下配置，将 rpc 块下的第一行 LAB\_ID 修改为对应站点的 LAB\_ID
 
@@ -101,7 +101,7 @@ rpc:
     client_secret: 2c8ec39e-9887-482a-b28b-e64c496b601c
 ```
 
-###7. 增加 supervisor 配置
+### 7. 增加 supervisor 配置
 
 >以软连接的方式增加 supervisor 配置，配置均来源于代码库，最后需要重启步骤1创建的的 Swoole Docker
 
@@ -122,7 +122,7 @@ ln -s /data/gini-modules/ctrl-user/supervisor.ctrl.user.mq.conf .
 docker restart swoole
 ```
 
-###8. 增加 ctrl-equipment 的 cron 配置
+### 8. 增加 ctrl-equipment 的 cron 配置
 
 >确定 cron-server 的版本大于等于 v1.2.0-d2018032801，在其配置文件 sites 块中增加如下配置并重启：
 
@@ -138,7 +138,7 @@ docker restart swoole
 docker restart cron-server
 ```
 
-###9. 安装 Jarvis
+### 9. 安装 Jarvis
 
 >在用户目录下增加 Javirs 映射文件夹(config & logs，具体可参考青岛大学)
 
@@ -156,7 +156,7 @@ docker run \
 
 ```
 
-###10. 增加 Nginx 配置
+### 10. 增加 Nginx 配置
 
 >直接在站点现有 Nginx 配置上增加如下配置并重启 Nginx Docker 即可
 
@@ -186,7 +186,7 @@ location /friday {
 docker restart nginx
 ```
 
-###11. 在 yiqikong-directory 数据库中增加相关记录
+### 11. 在 yiqikong-directory 数据库中增加相关记录
 
 在 yiqikong-directory 的 address 表中增加 4 条记录，具体如下:
 
