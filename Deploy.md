@@ -84,7 +84,7 @@ docker run \
 
 ```
 gini composer init
-composer init
+composer install
 gini cache
 gini orm update
 ```
