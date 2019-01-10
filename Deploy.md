@@ -89,9 +89,10 @@ gini cache
 gini orm update
 ```
 
-### 6. 修改 ctrl-sample 配置
+### 6. 修改 ctrl 配置
 
 >修改 ctrl-sample 的 raw/config/app.yml 配置。如下配置，将 rpc 块下的第一行 LAB\_ID 修改为对应站点的 LAB\_ID
+>修改 ctrl-equipment 的 raw/config/app.yml 配置。如下配置，将 rpc 块下的第一行 LAB\_ID 修改为对应站点的 LAB\_ID
 
 ```
 rpc:
