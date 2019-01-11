@@ -69,7 +69,7 @@ docker run \
     -p 172.17.42.1:9898:9898 \
     -p 172.17.42.1:9509:9509 \
     --restart=always \
-    docker.genee.in/genee/reserv-server:v0.5.0-d2018011101
+    docker.genee.in/genee/reserv-server:v0.7.2-d2019011101
 ```
 
 ### 5. 安装 App 相关的 Gini 应用
