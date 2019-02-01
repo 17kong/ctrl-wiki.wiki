@@ -28,6 +28,11 @@
     * [仪器服务](http://github.com/17kong/ctrl-wiki/wiki/APIv1_仪器服务)
     * [培训服务](http://github.com/17kong/ctrl-wiki/wiki/APIv1_培训服务)
 
+### [Meeting](https://github.com/17kong/ctrl-wiki/wiki/APIv1_会议室服务)
+
+* [API(v1 Restful)](http://github.com/17kong/ctrl-wiki/wiki/APIv1_会议室服务)
+    * [会议室服务](http://github.com/17kong/ctrl-wiki/wiki/APIv1_会议室服务)
+
 ## 附录
 
 * [改动日志](https://github.com/17kong/ctrl-wiki/blob/master/CHANGELOG.md)
