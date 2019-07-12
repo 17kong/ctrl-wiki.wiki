@@ -78,9 +78,11 @@ docker run \
   * ctrl-charge
   * ctrl-equipment
   * ctrl-record
-  * ctrl-reserve
+  * ctrl-reserve 请使用 0.1.8 版本
   * ctrl-sample
   * ctrl-user
+
+**请务必进行框架更新！！！**
 
 ```
 gini composer init
