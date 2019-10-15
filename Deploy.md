@@ -103,6 +103,12 @@ rpc:
     client_secret: 2c8ec39e-9887-482a-b28b-e64c496b601c
 ```
 
+> 修改ctrl-reserve 服务中的raw/config/app.yml 配置。将site块下增加自身LAB\_ID的配置，如下所示：
+```
+siteid:
+  ayfy_repro: 'cf-lite'
+```
+
 > 其中ctrl-equipment服务在更新完配置后需要强制更新一次全量仪器信息
 
 ```
