@@ -103,6 +103,12 @@ rpc:
     client_secret: 2c8ec39e-9887-482a-b28b-e64c496b601c
 ```
 
+> 其中ctrl-equipment服务在更新完配置后需要强制更新一次全量仪器信息
+
+```
+gini equipment get
+```
+
 ### 7. 增加 supervisor 配置
 
 >以软连接的方式增加 supervisor 配置，配置均来源于代码库，最后需要重启步骤1创建的的 Swoole Docker
@@ -113,6 +119,7 @@ ln -s /data/gini-modules/ctrl-charge/supervisor.ctrl.charge.mq.conf .
 ln -s /data/gini-modules/ctrl-equipment/supervisor.ctrl.equipment.conf .
 ln -s /data/gini-modules/ctrl-equipment/supervisor.ctrl.equipment.mq.conf .
 ln -s /data/gini-modules/ctrl-record/supervisor.ctrl.record.conf .
+ln -s /data/gini-modules/ctrl-record/supervisor.ctrl.record.mq.conf .
 ln -s /data/gini-modules/ctrl-reserve/supervisor.ctrl.reserve.conf .
 ln -s /data/gini-modules/ctrl-reserve/supervisor.ctrl.reserve.mq.conf .
 ln -s /data/gini-modules/ctrl-sample/supervisor.ctrl.sample.conf .
